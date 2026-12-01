@@ -43,3 +43,5 @@ Homework/Homework 8 Neural Networks and Deep Learning/data.zip
 .ipynb_checkpoints/
 Homework/Homework 8 Neural Networks and Deep Learning/data/
 Homework/Homework 8 Neural Networks and Deep Learning/data/
+*.onnx
+*.onnx.data
