@@ -1,0 +1,2 @@
+*.joblib filter=lfs diff=lfs merge=lfs -text
+Homework/Homework[[:space:]]8[[:space:]]Neural[[:space:]]Networks[[:space:]]and[[:space:]]Deep[[:space:]]Learning/data.zip filter=lfs diff=lfs merge=lfs -text
