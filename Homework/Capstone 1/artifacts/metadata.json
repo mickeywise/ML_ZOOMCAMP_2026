@@ -1,0 +1,67 @@
+{
+  "project": "ResolveIQ",
+  "target": "resolution_hours",
+  "classification_target": "resolution_hours greater than the training 75th percentile",
+  "resolution_threshold_hours": 625.533448888889,
+  "classification_probability_threshold": 0.4,
+  "features": [
+    "issue_type",
+    "issue_priority",
+    "issue_proj",
+    "created_month",
+    "created_day_of_week",
+    "created_hour",
+    "created_is_weekend"
+  ],
+  "categorical_features": [
+    "issue_type",
+    "issue_priority",
+    "issue_proj"
+  ],
+  "numerical_features": [
+    "created_month",
+    "created_day_of_week",
+    "created_hour",
+    "created_is_weekend"
+  ],
+  "support_types": [
+    "Ticket",
+    "Service",
+    "HD Service"
+  ],
+  "split": {
+    "train_years": [
+      2019,
+      2021
+    ],
+    "validation_year": 2022,
+    "reserved_test_year": 2023,
+    "train_records": 13953,
+    "validation_records": 6086,
+    "reserved_test_records": 1293
+  },
+  "validation_metrics": {
+    "regression": {
+      "mae_hours": 447.67958203848576,
+      "rmse_hours": 1021.2700458609713,
+      "r2": -0.030561236503339195
+    },
+    "classification": {
+      "accuracy": 0.4801183043049622,
+      "precision": 0.2505296610169492,
+      "recall": 0.7390625,
+      "f1": 0.37420886075949367,
+      "pr_auc": 0.32890344985991715
+    }
+  },
+  "models": {
+    "regression": "LinearRegression with log1p target transformation",
+    "classification": "LogisticRegression with class_weight='balanced'"
+  },
+  "random_state": 42,
+  "notes": [
+    "The 2023 holdout is not used for fitting or model selection.",
+    "The extended-resolution threshold is data-derived, not an official SLA.",
+    "Project identity may not generalise to projects unseen during training."
+  ]
+}
